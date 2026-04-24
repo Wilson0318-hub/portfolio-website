@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>張家豪｜個人履歷網站</title>
+    <meta name="description" content="張家豪的個人履歷作品集網站，展示 Web 開發、AI 專案、全端工程學習與系統實作成果。">
+    <meta name="author" content="張家豪">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="progressBar"></div>
+    <header>
+        <nav>
+            <h1>張家豪</h1>
+
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
+
+            <ul id="navMenu">
+                <li><a href="#about">關於我</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#projects">專案</a></li>
+                <li><a href="#goals">目標</a></li>
+                <li><a href="#contact">聯絡我</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div>
+                <p>資訊管理系學生｜全端工程師養成中｜AI 專案實作者</p>
+                <h2>
+                    <span id="typewriter"></span>
+                </h2>
+                <p>
+                    我熱衷於將想法轉化為可實際運行的產品，
+                    目前專注於 Web 開發、AI 應用整合與系統實作，
+                    持續累積從需求發想、功能設計到系統落地的能力。
+                </p>
+                <a href="#projects" class="btn btn-primary">查看作品</a>
+                <a href="#contact" class="btn btn-secondary">聯絡我</a>
+                <a href="#" download class="btn btn-secondary">履歷準備中</a>
+            </div>
+        </section>
+
+        <section id="about" class="reveal">
+            <h2>關於我</h2>
+            <p>
+                我目前就讀國立雲林科技大學資訊管理系，
+                對全端開發、AI 應用與系統設計有高度興趣。
+                我喜歡從真實需求出發，把問題拆解成可以實作的功能，
+                並一步一步把專案做成真正能被使用的系統。
+            </p>
+            <p>
+                目前我已投入多個實作型專案，
+                包含 LINE AI 行程助理、租屋契約分析系統與後端 API 開發。
+                在開發過程中，我持續累積 Python、Flask、FastAPI、資料庫、API 串接與部署經驗，
+                並朝向具備技術實作與產品思維的工程師前進。
+            </p>
+        </section>
+
+        <section id="skills" class="reveal">
+            <h2>技能與工具</h2>
+
+            <div>
+                <h3>Frontend</h3>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Backend</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>Flask</li>
+                    <li>FastAPI</li>
+                    <li>Node.js（學習中）</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Database</h3>
+                <ul>
+                    <li>MySQL</li>
+                    <li>SQLite</li>
+                    <li>Supabase</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Tools</h3>
+                <ul>
+                    <li>Git</li>
+                    <li>GitHub</li>
+                    <li>Docker</li>
+                    <li>Postman</li>
+                    <li>VS Code</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>AI / Integration</h3>
+                <ul>
+                    <li>Gemini API</li>
+                    <li>OpenAI API</li>
+                    <li>Prompt Design</li>
+                    <li>API Integration</li>
+                    <li>基礎檢索流程設計</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects" class="reveal">
+            <h2>專案作品</h2>
+
+            <article>
+                <img src="images/project1.jpg" alt="LINE AI 行程助理專案展示圖片" class="project-image">
+                <h3>LINE AI 行程助理</h3>
+                <p>
+                    以 LINE Bot 為核心的個人 AI 行程助理，
+                    支援任務新增、今日/明日查詢、逾期管理、重複任務與提醒功能，
+                    並持續朝自然語言解析與智慧摘要方向優化。
+                </p>
+                <p>技術：Python、Flask、LINE Messaging API、排程系統、資料處理</p>
+                <a href="https://github.com/repos" class="btn btn-primary">GitHub 準備中</a>
+                <a href="#" class="btn btn-secondary">Demo 準備中</a>
+            </article>
+
+            <article>
+                <img src="images/project2.jpg" alt="G-lens 租屋契約分析系統專案展示圖片" class="project-image">
+                <h3>G-lens 租屋契約分析系統</h3>
+                <p>
+                    針對台灣租屋契約設計的 AI 分析系統，
+                    協助使用者辨識契約中可能存在的不合理或違法條款，
+                    結合法規知識整理、語意檢索與 LLM 分析流程。
+                </p>
+                <p>技術：Python、Gemini API、Embedding、Supabase、檢索流程設計</p>
+                <a href="https://github.com/repos" class="btn btn-primary">GitHub 準備中</a>
+                <a href="#" class="btn btn-secondary">Demo 準備中</a>
+            </article>
+
+            <article>
+                <img src="images/project3.jpg" alt="Cloud ToDo API 專案展示圖片" class="project-image">
+                <h3>Cloud ToDo API</h3>
+                <p>
+                    這是一個以任務管理為主題的 RESTful API 練習專案，
+                    支援基本的任務新增、查詢與刪除功能，
+                    並透過 Docker 容器化與 AWS EC2 進行部署。
+                </p>
+                <p>技術：Flask、Docker、AWS EC2、REST API</p>
+                <a href="https://github.com/repos" class="btn btn-primary">GitHub 準備中</a>
+                <a href="#" class="btn btn-secondary">Demo 準備中</a>
+            </article>
+        </section>
+
+        <section id="goals" class="reveal">
+            <h2>學習歷程與未來目標</h2>
+            <p>
+                我目前正持續累積實作型作品，
+                希望在學生時期建立完整的開發能力，
+                包含前端、後端、資料庫、AI 整合與部署流程。
+            </p>
+            <p>
+                我不只想學會如何寫功能，
+                也希望理解一個產品從需求發想、系統規劃到實際落地的完整過程。
+                未來我希望朝全端工程師與產品開發者方向前進，
+                打造真正能解決問題、也能被使用的數位產品。
+            </p>
+        </section>
+
+        <section id="contact" class="reveal">
+            <h2>聯絡我</h2>
+            <p>如果你對我的專案、作品或合作有興趣，歡迎透過以下方式與我聯絡。</p>
+            <ul>
+                <li>Email：hamstergoat123@gmail.com</li>
+                <li>GitHub：github.com/Wilson0318-hub</li>
+                <li>LinkedIn：建置中</li>
+            </ul>
+            <a href="mailto:hamstergoat123@gmail.com" class="btn btn-primary">寄信給我</a>
+            <a href="files/resume.pdf" download class="btn btn-secondary">履歷準備中</a>
+</section>
+    </main>
+
+    <button id="backToTop">↑</button>
+    <footer>
+        <p>張家豪 Portfolio Website</p>
+        <p>Built with HTML, CSS and JavaScript</p>
+        <p>© 2026 Chang Jia-Hao</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    
